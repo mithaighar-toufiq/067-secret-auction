@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#67 Secret Auction — Beginner</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg class="logo" viewBox="0 0 64 64"><rect x="26" y="6" width="12" height="26" rx="4" transform="rotate(35 32 32)" fill="#b45309"/><rect x="10" y="38" width="34" height="10" rx="3" transform="rotate(35 32 32)" fill="#fbbf24"/><rect x="8" y="54" width="48" height="6" fill="#92400e"/></svg>
+<h1>#67 Secret Auction</h1><p>Beginner &middot; Sealed bids, one winner</p></header>
+<main><section class="card"><h2 id="itemTitle">Item: Vintage Brass Lamp</h2>
+<label>Item name<input id="item" value="Vintage Brass Lamp"></label>
+<label>Your name<input id="name" placeholder="Bidder name" autocomplete="off"></label>
+<label>Your secret bid (₹)<input id="bid" type="number" min="1" placeholder="e.g. 1500"></label>
+<p class="err" id="err"></p><button id="add">Place Secret Bid</button>
+<p style="color:#d6c7a8">Pass the device to each bidder. Amounts stay hidden until the auction ends.</p></section>
+<section class="card"><h2>Bidders (<span id="count">0</span>)</h2><ul id="list"><li>No bids yet.</li></ul>
+<div id="winner"></div>
+<button id="reveal">End Auction &amp; Reveal Winner</button><button class="alt" id="reset">Reset Auction</button></section></main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>
